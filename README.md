@@ -244,8 +244,9 @@ results.
 
 ## How to cite
 
-Please cite this repository using the metadata in `CITATION.cff`. A Zenodo DOI will be added
-here.
+Please cite this repository using the metadata in `CITATION.cff`.
+Zenodo: https://doi.org/10.5281/zenodo.24841743 (all versions; version 1.0.0 is
+https://doi.org/10.5281/zenodo.24841744).
 
 ## License
 

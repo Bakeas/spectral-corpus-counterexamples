@@ -3,6 +3,7 @@ message: "If you use these data or this code, please cite them as below."
 type: software
 title: "Counterexamples to four open conjectures in the Duhamel-Cazenave corpus of spectral graph inequalities: data and code"
 version: 1.0.0
+doi: 10.5281/zenodo.24841743
 license: MIT
 authors:
   - family-names: Bakeas
