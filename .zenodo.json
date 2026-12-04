@@ -1,0 +1,34 @@
+{
+  "title": "Counterexamples to four open conjectures in the Duhamel-Cazenave corpus of spectral graph inequalities: data and code",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "<p>Explicit graphs that violate four conjectures (ids 670087, 710471, 2641169 and 2641433) that are marked open in the index of the Duhamel-Cazenave corpus of automatically generated spectral graph inequalities (version of 2026-12-04). For each one, the release gives the graph in graph6 format, the left- and right-hand sides at 60 digits, and an exact certificate (equitable partition, exact characteristic polynomials, interval arithmetic), together with three independent verification scripts.</p><p>Computational results; not refereed and not checked by a professional mathematician.</p>",
+  "creators": [
+    {
+      "name": "Bakeas, Vasileios",
+      "orcid": "0009-0002-9714-9372",
+      "affiliation": "University of Thessaly, Volos, Greece"
+    }
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "spectral graph theory",
+    "graph eigenvalues",
+    "counterexamples",
+    "conjectures",
+    "automated conjecture generation",
+    "Randić index",
+    "equitable partition",
+    "exact certificates",
+    "interval arithmetic"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2611.03879",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ],
+  "notes": "The code, searches, checks and text were produced with substantial help from Claude Opus 5.5 (Anthropic) under the author's direction; the author ran all computations and checked the results."
+}

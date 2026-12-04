@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite them as below."
+type: software
+title: "Counterexamples to four open conjectures in the Duhamel-Cazenave corpus of spectral graph inequalities: data and code"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Bakeas
+    given-names: Vasileios
+    orcid: "https://orcid.org/0009-0002-9714-9372"
+    affiliation: "University of Thessaly, Volos, Greece"
+abstract: >-
+  Explicit graphs that violate four conjectures (ids 670087, 710471, 2641169 and 2641433)
+  that are marked open in the index of the Duhamel-Cazenave corpus of automatically generated
+  spectral graph inequalities (version of 2026-12-04). For each one, the release gives the
+  graph in graph6 format, the left- and right-hand sides at 60 digits, and an exact
+  certificate (equitable partition, exact characteristic polynomials, interval arithmetic),
+  together with three independent verification scripts. Computational results; not refereed.
+keywords:
+  - spectral graph theory
+  - graph eigenvalues
+  - counterexamples
+  - conjectures
+  - automated conjecture generation
+  - Randić index
+  - equitable partition
+  - exact certificates
+  - interval arithmetic
+references:
+  - type: article
+    title: "Lemmas and Conjectures in Spectral Graph Theory"
+    authors:
+      - family-names: Cazenave
+        given-names: Tristan
+    year: 2026
+    identifiers:
+      - type: doi
+        value: "10.48550/arXiv.2611.03879"
+      - type: other
+        value: "arXiv:2611.03879"
+    url: "https://arxiv.org/abs/2611.03879"
